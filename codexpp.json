@@ -1,0 +1,38 @@
+{
+  "id": "zen-dialog-mode",
+  "name": "与神对话",
+  "version": "1.1.4",
+  "description": "只留下原生消息和输入框。通过 Codex++ 菜单、/zen 或 Mod+Alt+Z 切换，左上角可退出。",
+  "engines": {
+    "codexpp": 1
+  },
+  "renderer": [
+    "styles.js",
+    "renderer.js"
+  ],
+  "permissions": {
+    "routes": []
+  },
+  "config": {
+    "onLoad": {
+      "type": "select",
+      "title": "启动时的界面",
+      "default": "remember",
+      "options": [
+        {
+          "value": "remember",
+          "label": "记住上次选择"
+        },
+        {
+          "value": "zen",
+          "label": "进入极简模式"
+        },
+        {
+          "value": "normal",
+          "label": "使用普通模式"
+        }
+      ]
+    }
+  },
+  "repository": "shortlight5980/codexpp-zen-dialog-mode"
+}
